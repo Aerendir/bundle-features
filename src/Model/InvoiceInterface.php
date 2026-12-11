@@ -31,7 +31,7 @@ interface InvoiceInterface extends \JsonSerializable
     public function hasHeader(): bool;
 
     /**
-     * @return bool|InvoiceSectionHeader
+     * @return InvoiceSection
      */
     public function removeHeader();
 
